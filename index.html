@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Survey Deliverable Builder</title><link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/feds_drone_academy_logo.png" alt="FEDS Drone Academy Logo"/>
+    <div><h1>Survey Deliverable Builder</h1><p>Picture-based Q&A game: choose the correct deliverable package for each client requirement.</p></div>
+  </div>
+  <div class="actions"><button id="nextBtn">Next Question</button><button id="checkBtn">Check Answer</button><button id="resetBtn" class="secondary">Reset</button><button id="printBtn" class="secondary">Print / Save PDF</button></div>
+</header>
+
+<main>
+<section class="panel intro">
+  <div><h2>Game Objective</h2><p>Look at the picture and client request. Pick the correct deliverable package. Lesson: not every project needs the same outputs.</p></div>
+  <div class="score-card"><span>Score</span><strong id="score">0 / 6</strong><small id="progress">0 answered</small></div>
+</section>
+
+<section class="game-layout">
+  <section class="panel question-panel">
+    <h2 id="scenarioTitle">Scenario</h2>
+    <div id="scenePic" class="scene-pic"></div>
+    <h3 id="questionText"></h3>
+    <div id="options" class="options"></div>
+    <div id="feedback" class="feedback">Choose an answer and click Check Answer.</div>
+  </section>
+
+  <aside class="panel builder-panel">
+    <h2>Deliverable Builder Tool</h2>
+    <p class="note">Optional practice: select deliverables you think are needed for the current client request.</p>
+    <div id="deliverableList" class="deliverable-list"></div>
+    <button id="compareBtn">Compare My Package</button>
+    <div id="packageResult" class="package-result">Select deliverables to build your package.</div>
+  </aside>
+</section>
+
+<section class="panel answer-panel">
+  <h2>Trainer Answer Key</h2>
+  <div id="answerKey" class="answer-key"></div>
+</section>
+</main>
+<footer>Drone Academy Training Tool</footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
